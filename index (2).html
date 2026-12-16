@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nathalie Andrea Guerrero Orta | Portafolio Profesional</title>
+  <meta name="description" content="Portafolio profesional de Nathalie Andrea Guerrero Orta. Bachiller en Tecnología (Promoción 2026), egresada del Programa ¡Supérate! Fundación JUPÁ, experiencia en Recursos Humanos, Excel Expert MO-211 y desarrollo web." />
+  <meta name="author" content="Nathalie Andrea Guerrero Orta" />
+  
+  <!-- Tipografías Google Fonts: Cormorant Garamond (Editorial) & Plus Jakarta Sans (Limpia/Moderna) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'rose-dust': '#D8A7B1',
+            'rose-dust-dark': '#B87D8A',
+            'rose-pastel': '#F7ECEE',
+            'warm-white': '#FAF8F6',
+            'soft-beige': '#F2ECE7',
+            'ink-dark': '#2C292A',
+            'ink-muted': '#5F585A',
+            'champagne': '#C9B18C',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'editorial': '0 10px 35px -10px rgba(44, 41, 42, 0.06)',
+            'editorial-hover': '0 20px 45px -12px rgba(216, 167, 177, 0.25)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Estilos base editoriales y minimalistas */
+    :root {
+      --rose-dust: #D8A7B1;
+      --rose-pastel: #F7ECEE;
+      --warm-white: #FAF8F6;
+      --soft-beige: #F2ECE7;
+      --ink-dark: #2C292A;
+      --ink-muted: #5F585A;
+      --champagne: #C9B18C;
+    }
+
+    body {
+      background-color: var(--warm-white);
+      color: var(--ink-dark);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Bordes delicados característicos */
+    .border-editorial {
+      border: 1px solid rgba(201, 177, 140, 0.35);
+    }
+
+    .border-editorial-strong {
+      border: 1px solid rgba(201, 177, 140, 0.65);
+    }
+
+    /* Animaciones discretas al hacer scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Subrayado elegante en navegación */
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 1.5px;
+      background-color: var(--rose-dust);
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    /* Scrollbar sutil */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #DFC6CC;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D8A7B1;
+    }
+
+    /* Estilos dedicados exclusivamente para impresión/exportación de CV de 1 página en PDF */
+    a:focus-visible, button:focus-visible { outline: 2px solid #B87D8A; outline-offset: 3px; }
+    section[id] { scroll-margin-top: 5rem; }
+    @media screen and (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+
+    @media print {
+      header, main, footer, #toast { display: none !important; }
+      body * {
+        visibility: hidden;
+      }
+      #cv-printable-area,
+      #cv-printable-area * {
+        visibility: visible;
+      }
+      #cv-printable-area {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 12mm 15mm !important;
+        background: #FFFFFF !important;
+        box-shadow: none !important;
+        border: none !important;
+        font-size: 10.2px !important;
+        line-height: 1.35 !important;
+        color: #1F1D1E !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      @page {
+        size: letter;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-rose-dust/30 selection:text-ink-dark">
+
+  <!-- ===================================================================== -->
+  <!-- NAVEGACIÓN PRINCIPAL FIJA (10 SECCIONES OBLIGATORIAS)                  -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-40 bg-warm-white/90 backdrop-blur-md border-b border-champagne/25 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Monograma / Marca Personal -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-full bg-rose-pastel border-editorial flex items-center justify-center font-serif text-lg font-semibold text-ink-dark group-hover:bg-rose-dust/25 transition-colors">
+            NG
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif text-xl font-semibold tracking-tight text-ink-dark leading-none">Nathalie Guerrero</span>
+            <span class="text-[11px] uppercase tracking-[0.2em] text-ink-muted mt-1">Portafolio</span>
+          </div>
+        </a>
+
+        <!-- Menú Escritorio (10 secciones) -->
+        <nav aria-label="Navegación principal" class="hidden xl:flex items-center gap-5 text-[13px] font-medium text-ink-muted">
+          <a href="#inicio" class="nav-link hover:text-ink-dark transition-colors">Inicio</a>
+          <a href="#sobre-mi" class="nav-link hover:text-ink-dark transition-colors">Sobre mí</a>
+          <a href="#formacion" class="nav-link hover:text-ink-dark transition-colors">Formación</a>
+          <a href="#experiencia" class="nav-link hover:text-ink-dark transition-colors">Experiencia</a>
+          <a href="#habilidades" class="nav-link hover:text-ink-dark transition-colors">Habilidades</a>
+          <a href="#certificaciones" class="nav-link hover:text-ink-dark transition-colors">Certificaciones</a>
+          <a href="#proyectos" class="nav-link hover:text-ink-dark transition-colors">Proyectos</a>
+          <a href="#voluntariado" class="nav-link hover:text-ink-dark transition-colors">Voluntariado</a>
+          <a href="#idiomas" class="nav-link hover:text-ink-dark transition-colors">Idiomas</a>
+          <a href="#contacto" class="nav-link hover:text-ink-dark transition-colors">Contacto</a>
+        </nav>
+
+        <!-- Acciones rápidas escritorio + Botón Menú Móvil -->
+        <div class="flex items-center gap-3">
+          <a href="docs/resume_nathalie_guerrero.pdf" download class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-rose-pastel hover:bg-rose-dust/30 text-ink-dark text-xs font-semibold border-editorial transition-all cursor-pointer">
+            <svg class="w-3.5 h-3.5 text-rose-dust-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            Currículum
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" class="xl:hidden p-2.5 rounded-xl bg-soft-beige/80 hover:bg-rose-pastel text-ink-dark border-editorial transition-colors">
+            <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil y Tablet -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-warm-white border-b border-champagne/30 px-4 pt-3 pb-6 shadow-editorial">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm font-medium text-ink-muted">
+        <a href="#inicio" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Inicio</a>
+        <a href="#sobre-mi" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Sobre mí</a>
+        <a href="#formacion" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Formación</a>
+        <a href="#experiencia" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Experiencia</a>
+        <a href="#habilidades" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Habilidades</a>
+        <a href="#certificaciones" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Certificaciones</a>
+        <a href="#proyectos" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Proyectos</a>
+        <a href="#voluntariado" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Voluntariado</a>
+        <a href="#idiomas" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Idiomas</a>
+        <a href="#contacto" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-rose-pastel/60 hover:text-ink-dark transition-colors">Contacto</a>
+      </div>
+      <div class="mt-4 pt-4 border-t border-champagne/25 flex flex-wrap gap-3">
+        <a href="docs/resume_nathalie_guerrero.pdf" download class="w-full sm:w-auto flex-1 justify-center inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-rose-dust text-white text-xs font-semibold shadow-sm" onclick="closeMobileMenu()">
+          Descargar CV (PDF)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 1: INICIO (HERO EDITORIAL)                                    -->
+    <!-- ===================================================================== -->
+    <section id="inicio" class="relative pt-14 pb-20 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 overflow-hidden">
+      <!-- Detalles decorativos sutiles de fondo -->
+      <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-rose-pastel/70 blur-3xl"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute top-1/2 -left-28 w-80 h-80 rounded-full bg-soft-beige/90 blur-3xl"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Columna Izquierda: Presentación Principal -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-soft-beige border-editorial text-xs font-medium tracking-wide text-ink-muted">
+              <span class="w-2 h-2 rounded-full bg-rose-dust"></span>
+              <span>Panamá · Promoción 2026</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-ink-dark leading-[1.12] tracking-tight">
+              Nathalie Andrea <br class="hidden sm:inline" />
+              <span class="italic font-normal text-rose-dust-dark">Guerrero Orta</span>
+            </h1>
+
+            <p class="text-base sm:text-lg font-medium text-ink-dark/90 leading-relaxed max-w-2xl">
+              Bachiller en Tecnología &nbsp;|&nbsp; Interés en Recursos Humanos y Atención al Cliente
+            </p>
+
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed max-w-xl">
+              Bachiller en Tecnología (Instituto Fermín Naudeau, Promoción 2026) y egresada del Programa ¡Supérate! de Fundación JUPÁ (2024 – 2026), con experiencia práctica en Recursos Humanos y manejo avanzado de herramientas digitales.
+            </p>
+
+            <!-- Botones de Acción Principales -->
+            <div class="pt-3 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5">
+              <a href="#sobre-mi" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-ink-dark hover:bg-rose-dust-dark text-warm-white text-sm font-medium transition-all duration-300 shadow-editorial">
+                <span>Explorar trayectoria</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+
+              <!-- Vista previa e impresión directa a PDF / descarga docs/resume_nathalie_guerrero.pdf -->
+              <a href="docs/resume_nathalie_guerrero.pdf" download class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-rose-pastel/85 hover:bg-rose-pastel text-ink-dark text-sm font-medium border-editorial transition-all duration-300 cursor-pointer">
+                <svg class="w-4 h-4 text-rose-dust-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                Descargar CV (PDF)
+              </a>
+
+              <!-- Enlaces directos a LinkedIn y GitHub -->
+              <div class="flex items-center justify-center gap-2.5">
+                <a href="https://www.linkedin.com/in/nathalie-guerrero-o/" target="_blank" rel="noopener noreferrer" aria-label="Perfil de LinkedIn de Nathalie Guerrero" title="LinkedIn" class="w-11 h-11 rounded-full bg-warm-white hover:bg-rose-pastel text-ink-dark hover:text-rose-dust-dark border-editorial flex items-center justify-center transition-colors shadow-xs">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </a>
+                <a href="https://github.com/nathalieguerrero120-dot" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Nathalie Guerrero" title="GitHub" class="w-11 h-11 rounded-full bg-warm-white hover:bg-rose-pastel text-ink-dark hover:text-rose-dust-dark border-editorial flex items-center justify-center transition-colors shadow-xs">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Indicadores clave rápidos -->
+            <div class="pt-6 grid grid-cols-3 gap-4 border-t border-champagne/30 max-w-lg">
+              <div>
+                <p class="font-serif text-2xl font-semibold text-ink-dark">MO-211</p>
+                <p class="text-xs text-ink-muted mt-0.5">Excel Expert Certiport</p>
+              </div>
+              <div>
+                <p class="font-serif text-2xl font-semibold text-ink-dark">RR. HH.</p>
+                <p class="text-xs text-ink-muted mt-0.5">Tocumen y Grupo Fasa</p>
+              </div>
+              <div>
+                <p class="font-serif text-2xl font-semibold text-ink-dark">580 pts</p>
+                <p class="text-xs text-ink-muted mt-0.5">Certificación TOEIC</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Marco Editorial Preparado para Fotografía Personal (Sin rostros generados) -->
+          <div class="lg:col-span-5 flex justify-center reveal">
+            <div class="relative w-full max-w-[340px] sm:max-w-[360px]">
+              <!-- Marco decorativo desplazado en champagne -->
+              <div aria-hidden="true" class="absolute inset-0 translate-x-3.5 translate-y-3.5 rounded-[2rem] border-editorial-strong bg-soft-beige/50"></div>
+              
+              <!-- Contenedor principal de fotografía futura -->
+              <div class="relative rounded-[2rem] bg-gradient-to-b from-rose-pastel/90 via-warm-white to-soft-beige border-editorial p-7 sm:p-8 aspect-[4/5] flex flex-col items-center justify-between text-center shadow-editorial">
+                <div class="w-full flex items-center justify-between text-[11px] uppercase tracking-[0.2em] text-ink-muted">
+                  <span>Portafolio</span>
+                  <span class="text-champagne">●</span>
+                  <span>2026</span>
+                </div>
+
+                <!-- Emblema tipográfico elegante en lugar de retrato -->
+                <div class="my-auto flex flex-col items-center">
+                  <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full relative overflow-hidden bg-warm-white border-editorial-strong flex items-center justify-center shadow-sm mb-5">
+                    <span class="font-serif text-4xl sm:text-5xl italic font-semibold text-rose-dust-dark tracking-wider">NG</span>
+<img src="img/foto.jpg" alt="Foto de Nathalie Guerrero" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover" />
+                  </div>
+                  <p class="font-serif text-lg font-medium text-ink-dark">Nathalie A. Guerrero O.</p>
+                  <p class="text-xs text-ink-muted mt-1">Bachiller en Tecnología</p>
+                </div>
+
+                <div class="w-full pt-4 border-t border-champagne/30 flex items-center justify-center gap-2 text-[11px] text-ink-muted">
+                  <span>Recursos Humanos y Atención al Cliente</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 2: SOBRE MÍ                                                   -->
+    <!-- ===================================================================== -->
+    <section id="sobre-mi" class="py-20 sm:py-24 bg-soft-beige/55 border-y border-champagne/25">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start reveal">
+          <div class="lg:col-span-4">
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink-dark mt-2 leading-tight">
+              Sobre mí
+            </h2>
+            <div class="w-12 h-0.5 bg-champagne mt-4"></div>
+          </div>
+
+          <div class="lg:col-span-8 space-y-5 text-ink-muted text-base leading-relaxed">
+            <p class="text-ink-dark font-medium text-lg leading-relaxed">
+              Soy <span class="text-rose-dust-dark font-semibold">Bachiller en Tecnología</span> egresada del <span class="text-rose-dust-dark font-semibold">Instituto Fermín Naudeau (Promoción 2026)</span> y egresada del <span class="text-rose-dust-dark font-semibold">Programa ¡Supérate! de Fundación JUPÁ (2024 – 2026)</span>.
+            </p>
+            <p>
+              Durante mi formación he fortalecido mis competencias en inglés, tecnología y comunicación. Cuento con experiencia práctica en el área de Recursos Humanos y conocimientos sólidos en herramientas digitales y gestión documental.
+            </p>
+            <p>
+              Me caracterizo por ser una persona responsable, comunicativa, organizada, amable y comprometida con mi aprendizaje continuo. Tengo facilidad para relacionarme con las personas, trabajar en equipo, adaptarme a diferentes entornos, tomar iniciativa y resolver problemas, con especial interés en <strong class="font-semibold text-ink-dark">Recursos Humanos, Atención al Cliente, comunicación organizacional y desarrollo profesional</strong>.
+            </p>
+
+            <!-- Pilares personales -->
+            <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial">
+                <p class="font-serif text-lg font-semibold text-ink-dark">Vocación de Servicio</p>
+                <p class="text-xs text-ink-muted mt-1 leading-relaxed">Empatía, amabilidad y enfoque genuino en atención al cliente y talento humano.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial">
+                <p class="font-serif text-lg font-semibold text-ink-dark">Rigor y Orden</p>
+                <p class="text-xs text-ink-muted mt-1 leading-relaxed">Precisión en organización de expedientes, archivos y procesos administrativos.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial">
+                <p class="font-serif text-lg font-semibold text-ink-dark">Iniciativa y Mejora</p>
+                <p class="text-xs text-ink-muted mt-1 leading-relaxed">Adaptabilidad y compromiso constante con el crecimiento profesional.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 3: FORMACIÓN ACADÉMICA                                        -->
+    <!-- ===================================================================== -->
+    <section id="formacion" class="py-20 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl reveal">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink-dark mt-2">
+            Formación Académica
+          </h2>
+          <div class="w-12 h-0.5 bg-champagne mt-4"></div>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Institución 1 -->
+          <article class="reveal rounded-3xl bg-warm-white p-8 border-editorial shadow-editorial hover:shadow-editorial-hover transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-5">
+                <span class="px-3.5 py-1 rounded-full bg-rose-pastel text-ink-dark text-xs font-semibold">2023 – 2026 · Promoción 2026</span>
+                <div class="w-10 h-10 rounded-2xl bg-soft-beige border-editorial flex items-center justify-center text-rose-dust-dark">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                  </svg>
+                </div>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-ink-dark">Instituto Fermín Naudeau</h3>
+              <p class="text-sm font-medium text-rose-dust-dark mt-1">Bachiller en Tecnología · Educación Secundaria</p>
+              <p class="text-sm text-ink-muted mt-4 leading-relaxed">
+                Formación académica integral de nivel medio con énfasis en tecnología, consolidando bases analíticas, disciplina y preparación profesional.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-champagne/25 text-xs text-ink-muted flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-champagne"></span>
+              <span>Panamá · Promoción 2026</span>
+            </div>
+          </article>
+
+          <!-- Institución 2 -->
+          <article class="reveal rounded-3xl bg-warm-white p-8 border-editorial shadow-editorial hover:shadow-editorial-hover transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-5">
+                <span class="px-3.5 py-1 rounded-full bg-rose-pastel text-ink-dark text-xs font-semibold">2024 – 2026</span>
+                <div class="w-10 h-10 rounded-2xl bg-soft-beige border-editorial flex items-center justify-center text-rose-dust-dark">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-ink-dark">Programa ¡Supérate! Fundación JUPÁ</h3>
+              <p class="text-sm font-medium text-rose-dust-dark mt-1">Egresada del Programa de Excelencia</p>
+              <p class="text-sm text-ink-muted mt-4 leading-relaxed">
+                Formación complementaria intensiva en idioma inglés, herramientas tecnológicas, habilidades profesionales, liderazgo y desarrollo personal.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-champagne/25 text-xs text-ink-muted flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-champagne"></span>
+              <span>Inglés · Tecnología · Desarrollo Personal</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Formación Complementaria Destacada: Visita de Aprendizaje -->
+        <div class="mt-8 reveal">
+          <article class="rounded-3xl bg-rose-pastel/40 p-7 sm:p-8 border-editorial flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="space-y-2 max-w-3xl">
+              <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-rose-dust-dark">
+                <span>Formación Complementaria · Visita Formativa · Panamá · 2026</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-ink-dark">
+                Visita de aprendizaje – Recursos Humanos y Seguridad
+              </h3>
+              <p class="text-sm text-ink-muted leading-relaxed">
+                Experiencia formativa orientada al conocimiento directo de las funciones y procesos de las áreas de Recursos Humanos y Seguridad, compartiendo con profesionales del entorno empresarial sobre sus responsabilidades y gestión operativa.
+              </p>
+            </div>
+            <div class="shrink-0">
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-warm-white border-editorial text-xs font-semibold text-ink-dark">
+                <span class="w-2 h-2 rounded-full bg-champagne"></span>
+                Inmersión Empresarial 2026
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 4: EXPERIENCIA PROFESIONAL (CRONOLÓGICA INVERSA)              -->
+    <!-- ===================================================================== -->
+    <section id="experiencia" class="py-20 sm:py-24 bg-soft-beige/55 border-y border-champagne/25">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl reveal">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink-dark mt-2">
+            Experiencia Profesional
+          </h2>
+          <div class="w-12 h-0.5 bg-champagne mt-4"></div>
+        </div>
+
+        <div class="mt-12 space-y-8">
+          <!-- EXPERIENCIA 1 (MÁS RECIENTE): Aeropuerto Internacional de Tocumen -->
+          <article class="reveal rounded-3xl bg-warm-white p-8 sm:p-10 border-editorial-strong shadow-editorial">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-champagne/30">
+              <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-pastel text-ink-dark text-xs font-semibold mb-3">
+                  <span>Octubre – Diciembre 2026 · Pasantía</span>
+                </div>
+                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-ink-dark">
+                  Aeropuerto Internacional de Tocumen
+                </h3>
+                <p class="text-sm sm:text-base font-medium text-rose-dust-dark mt-1">
+                  Asistente Administrativa | Pasante | Recursos Humanos – Archivos · Panamá
+                </p>
+              </div>
+              <div class="lg:text-right">
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-soft-beige border-editorial text-xs font-medium text-ink-dark">
+                  <svg class="w-4 h-4 text-champagne" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+                  </svg>
+                  Gestión de Expedientes y Archivo RR. HH.
+                </span>
+              </div>
+            </div>
+
+            <div class="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <div class="lg:col-span-5 space-y-3">
+                <h4 class="font-serif text-xl font-semibold text-ink-dark">Aporte y Aprendizaje</h4>
+                <p class="text-sm text-ink-muted leading-relaxed">
+                  Desempeño administrativo en el departamento de Recursos Humanos de una institución estratégica nacional, fortaleciendo la confidencialidad, trazabilidad documental y organización sistemática de expedientes del personal.
+                </p>
+              </div>
+
+              <div class="lg:col-span-7">
+                <h4 class="font-serif text-xl font-semibold text-ink-dark mb-4">Responsabilidades Principales</h4>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm text-ink-dark">
+                  <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial">
+                    <span class="w-5 h-5 rounded-full bg-rose-pastel text-rose-dust-dark flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                    <span>Apoyo en la organización y gestión de expedientes del personal.</span>
+                  </li>
+                  <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial">
+                    <span class="w-5 h-5 rounded-full bg-rose-pastel text-rose-dust-dark flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                    <span>Archivo y clasificación de documentos, incluyendo justificaciones, en los expedientes correspondientes.</span>
+                  </li>
+                  <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial">
+                    <span class="w-5 h-5 rounded-full bg-rose-pastel text-rose-dust-dark flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                    <span>Colaboración en el mantenimiento y actualización del archivo físico del departamento de Recursos Humanos.</span>
+                  </li>
+                  <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial">
+                    <span class="w-5 h-5 rounded-full bg-rose-pastel text-rose-dust-dark flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                    <span>Contribución al orden y resguardo de la documentación del personal.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- EXPERIENCIA 2: Grupo Fasa – BMW de Costa del Este -->
+          <article class="reveal rounded-3xl bg-warm-white p-8 sm:p-10 border-editorial shadow-editorial">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-champagne/30">
+              <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-soft-beige text-ink-dark text-xs font-semibold mb-3">
+                  <span>2026 · Pasantía de una semana</span>
+                </div>
+                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-ink-dark">
+                  Grupo Fasa – BMW de Costa del Este
+                </h3>
+                <p class="text-sm sm:text-base font-medium text-rose-dust-dark mt-1">
+                  Pasante – Recursos Humanos · Panamá
+                </p>
+              </div>
+              <div class="lg:text-right">
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-soft-beige border-editorial text-xs font-medium text-ink-dark">
+                  <svg class="w-4 h-4 text-champagne" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  Contratación y Gestión Documental
+                </span>
+              </div>
+            </div>
+
+            <div class="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <div class="lg:col-span-5 space-y-3">
+                <h4 class="font-serif text-xl font-semibold text-ink-dark">Aprendizaje y Aporte</h4>
+                <p class="text-sm text-ink-muted leading-relaxed">
+                  Acercamiento práctico a los procesos de contratación y cumplimiento laboral en el sector corporativo automotriz, apoyando la validación documental de nuevos ingresos y trámites ante entidades laborales.
+                </p>
+              </div>
+
+              <div class="lg:col-span-7">
+                <h4 class="font-serif text-xl font-semibold text-ink-dark mb-4">Responsabilidades Principales</h4>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm text-ink-dark">
+                  <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial">
+                    <span class="w-5 h-5 rounded-full bg-rose-pastel text-rose-dust-dark flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                    <span>Apoyo en la actualización de datos y gestión documental de colaboradores.</span>
+                  </li>
+                  <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial">
+                    <span class="w-5 h-5 rounded-full bg-rose-pastel text-rose-dust-dark flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                    <span>Colaboración en la preparación y envío de contratos a MITRADEL, así como en la recepción y archivo de documentos.</span>
+                  </li>
+                  <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial sm:col-span-2">
+                    <span class="w-5 h-5 rounded-full bg-rose-pastel text-rose-dust-dark flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                    <span>Verificación de que los expedientes de nuevos ingresos contaran con la documentación requerida.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 5: HABILIDADES (INTERPERSONALES Y TÉCNICAS)                   -->
+    <!-- ===================================================================== -->
+    <section id="habilidades" class="py-20 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl reveal">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink-dark mt-2">
+            Habilidades Profesionales
+          </h2>
+          <div class="w-12 h-0.5 bg-champagne mt-4"></div>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8">
+          
+          <!-- Categoría 1: Habilidades Interpersonales -->
+          <div class="lg:col-span-5 reveal rounded-3xl bg-rose-pastel/45 p-8 border-editorial flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-2xl bg-warm-white border-editorial flex items-center justify-center text-rose-dust-dark">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <h3 class="font-serif text-2xl font-semibold text-ink-dark">Habilidades Interpersonales</h3>
+              </div>
+              <p class="text-sm text-ink-muted leading-relaxed mb-6">
+                Fortalezas personales que facilitan la colaboración, la organización de equipos y una comunicación clara y empática.
+              </p>
+
+              <div class="flex flex-wrap gap-2.5">
+                <span class="px-4 py-2 rounded-full bg-warm-white border-editorial text-sm font-medium text-ink-dark shadow-xs">Comunicación efectiva</span>
+                <span class="px-4 py-2 rounded-full bg-warm-white border-editorial text-sm font-medium text-ink-dark shadow-xs">Trabajo en equipo</span>
+                <span class="px-4 py-2 rounded-full bg-warm-white border-editorial text-sm font-medium text-ink-dark shadow-xs">Responsabilidad</span>
+                <span class="px-4 py-2 rounded-full bg-warm-white border-editorial text-sm font-medium text-ink-dark shadow-xs">Organización</span>
+                <span class="px-4 py-2 rounded-full bg-warm-white border-editorial text-sm font-medium text-ink-dark shadow-xs">Resolución de problemas</span>
+                <span class="px-4 py-2 rounded-full bg-warm-white border-editorial text-sm font-medium text-ink-dark shadow-xs">Facilidad de aprendizaje</span>
+                <span class="px-4 py-2 rounded-full bg-warm-white border-editorial text-sm font-medium text-ink-dark shadow-xs">Adaptabilidad e iniciativa</span>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-champagne/30 text-xs text-ink-muted italic">
+              “La calidad del trabajo en equipo nace de la escucha, el respeto y el compromiso compartido.”
+            </div>
+          </div>
+
+          <!-- Categoría 2: Habilidades Técnicas (Exactamente las herramientas indicadas y sus niveles) -->
+          <div class="lg:col-span-7 reveal rounded-3xl bg-warm-white p-8 border-editorial shadow-editorial">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-2xl bg-soft-beige border-editorial flex items-center justify-center text-rose-dust-dark">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-serif text-2xl font-semibold text-ink-dark">Habilidades Técnicas</h3>
+              </div>
+            </div>
+            <p class="text-sm text-ink-muted leading-relaxed mb-6">
+              Dominio verificado de herramientas ofimáticas, diseño visual y fundamentos de desarrollo y bases de datos.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- Avanzado -->
+              <div class="p-4 rounded-2xl bg-soft-beige/55 border-editorial flex items-center justify-between gap-2">
+                <span class="text-sm font-semibold text-ink-dark">Microsoft Excel</span>
+                <span class="px-3 py-1 rounded-full bg-rose-dust text-white text-xs font-semibold shrink-0">Avanzado · MOS</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-soft-beige/55 border-editorial flex items-center justify-between gap-2">
+                <span class="text-sm font-semibold text-ink-dark">Canva</span>
+                <span class="px-3 py-1 rounded-full bg-rose-dust text-white text-xs font-semibold shrink-0">Avanzado</span>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-champagne/30 text-xs text-ink-muted italic">
+              “La calidad del trabajo en equipo nace de la escucha, el respeto y el compromiso compartido.”
+            </div>
+          </div>
+
+          <!-- Categoría 2: Habilidades Técnicas (Exactamente las herramientas indicadas y sus niveles) -->
+          <div class="lg:col-span-7 reveal rounded-3xl bg-warm-white p-8 border-editorial shadow-editorial">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-2xl bg-soft-beige border-editorial flex items-center justify-center text-rose-dust-dark">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-serif text-2xl font-semibold text-ink-dark">Habilidades Técnicas</h3>
+              </div>
+            </div>
+            <p class="text-sm text-ink-muted leading-relaxed mb-6">
+              Dominio verificado de herramientas ofimáticas, diseño visual y fundamentos de desarrollo y bases de datos.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- Avanzado -->
+              <div class="p-4 rounded-2xl bg-soft-beige/55 border-editorial flex items-center justify-between">
+                <span class="text-sm font-semibold text-ink-dark">Microsoft Excel</span>
+                <span class="px-3 py-1 rounded-full bg-rose-dust text-white text-xs font-semibold">Avanzado</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-soft-beige/55 border-editorial flex items-center justify-between">
+                <span class="text-sm font-semibold text-ink-dark">Canva</span>
+                <span class="px-3 py-1 rounded-full bg-rose-dust text-white text-xs font-semibold">Avanzado</span>
+              </div>
+
+              <!-- Intermedio -->
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial flex items-center justify-between">
+                <span class="text-sm font-medium text-ink-dark">Microsoft Word</span>
+                <span class="px-3 py-1 rounded-full bg-rose-pastel text-ink-dark text-xs font-medium border border-rose-dust/30">Intermedio</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial flex items-center justify-between">
+                <span class="text-sm font-medium text-ink-dark">Microsoft Outlook</span>
+                <span class="px-3 py-1 rounded-full bg-rose-pastel text-ink-dark text-xs font-medium border border-rose-dust/30">Intermedio</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial flex items-center justify-between">
+                <span class="text-sm font-medium text-ink-dark">Google Workspace</span>
+                <span class="px-3 py-1 rounded-full bg-rose-pastel text-ink-dark text-xs font-medium border border-rose-dust/30">Intermedio</span>
+              </div>
+
+              <!-- Básico -->
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial flex items-center justify-between">
+                <span class="text-sm font-medium text-ink-dark">Microsoft PowerPoint</span>
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-muted text-xs font-medium">Básico</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial flex items-center justify-between">
+                <span class="text-sm font-medium text-ink-dark">HTML y CSS</span>
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-muted text-xs font-medium">Básico</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial flex items-center justify-between">
+                <span class="text-sm font-medium text-ink-dark">Python</span>
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-muted text-xs font-medium">Básico</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-warm-white border-editorial flex items-center justify-between sm:col-span-2">
+                <span class="text-sm font-medium text-ink-dark">SQL y Supabase</span>
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-muted text-xs font-medium">Básico</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 6: CERTIFICACIONES Y CAPACITACIONES                           -->
+    <!-- ===================================================================== -->
+    <section id="certificaciones" class="py-20 sm:py-24 bg-soft-beige/55 border-y border-champagne/25">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl reveal">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink-dark mt-2">
+            Certificaciones y Capacitaciones
+          </h2>
+          <div class="w-12 h-0.5 bg-champagne mt-4"></div>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-7">
+          <!-- Certificación 1: Excel Expert MO-211 -->
+          <article class="reveal rounded-3xl bg-warm-white p-8 border-editorial-strong shadow-editorial relative overflow-hidden flex flex-col justify-between">
+            <div aria-hidden="true" class="absolute top-0 right-0 w-24 h-24 bg-rose-pastel/70 rounded-bl-full"></div>
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-rose-pastel border-editorial flex items-center justify-center text-rose-dust-dark mb-6 relative">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                </svg>
+              </div>
+              <span class="text-xs uppercase tracking-widest text-champagne font-semibold">Microsoft / Certiport · MO-211 · 2026</span>
+              <h3 class="font-serif text-2xl font-semibold text-ink-dark mt-2 leading-snug">
+                Microsoft Office Specialist (MOS): Excel Expert
+              </h3>
+              <p class="text-sm text-ink-muted mt-3 leading-relaxed">
+                Acreditación internacional de nivel experto en análisis de datos, fórmulas avanzadas, tablas dinámicas y gestión estructurada de hojas de cálculo.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-champagne/25 flex items-center justify-between text-xs font-medium text-ink-dark">
+              <span>Credencial Oficial · 2026</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-rose-pastel text-rose-dust-dark">Verificada</span>
+            </div>
+          </article>
+
+          <!-- Certificación 2: TOEIC -->
+          <article class="reveal rounded-3xl bg-warm-white p-8 border-editorial-strong shadow-editorial relative overflow-hidden flex flex-col justify-between">
+            <div aria-hidden="true" class="absolute top-0 right-0 w-24 h-24 bg-soft-beige rounded-bl-full"></div>
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-soft-beige border-editorial flex items-center justify-center text-rose-dust-dark mb-6 relative">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+                </svg>
+              </div>
+              <span class="text-xs uppercase tracking-widest text-champagne font-semibold">Idioma Inglés · ETS · 2026</span>
+              <h3 class="font-serif text-2xl font-semibold text-ink-dark mt-2 leading-snug">
+                Certificación TOEIC
+              </h3>
+              <div class="mt-3 inline-flex items-baseline gap-2 px-3.5 py-1.5 rounded-xl bg-rose-pastel/70 border-editorial">
+                <span class="font-serif text-2xl font-bold text-ink-dark">580</span>
+                <span class="text-xs font-medium text-ink-muted">puntos obtenidos</span>
+              </div>
+              <p class="text-sm text-ink-muted mt-3 leading-relaxed">
+                Evaluación internacional estandarizada de comprensión auditiva y lectura en inglés orientada a entornos académicos y profesionales.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-champagne/25 flex items-center justify-between text-xs font-medium text-ink-dark">
+              <span>Resultado Oficial · 2026</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-ink-dark">580 pts</span>
+            </div>
+          </article>
+
+          <!-- Capacitación 3: Banco Aliado -->
+          <article class="reveal rounded-3xl bg-warm-white p-8 border-editorial shadow-editorial relative overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-soft-beige border-editorial flex items-center justify-center text-rose-dust-dark mb-6">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <span class="text-xs uppercase tracking-widest text-champagne font-semibold">Banco Aliado · 2026</span>
+              <h3 class="font-serif text-2xl font-semibold text-ink-dark mt-2 leading-snug">
+                Capacitación sobre ahorro y finanzas personales
+              </h3>
+              <p class="text-sm text-ink-muted mt-3 leading-relaxed">
+                Formación práctica orientada a la planificación financiera, cultura del ahorro y administración responsable de recursos personales.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-champagne/25 flex items-center justify-between text-xs font-medium text-ink-dark">
+              <span>Banco Aliado</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-ink-dark">2026</span>
+            </div>
+          </article>
+
+          <!-- Tarjeta preparada para futuras certificaciones -->
+          <article class="reveal rounded-3xl bg-warm-white/60 p-8 border border-dashed border-champagne/70 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-warm-white border-editorial flex items-center justify-center text-champagne mb-6">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                </svg>
+              </div>
+              <span class="text-xs uppercase tracking-widest text-ink-muted font-semibold">Formación Continua</span>
+              <h3 class="font-serif text-2xl font-semibold text-ink-dark mt-2 leading-snug">
+                Próximas Certificaciones
+              </h3>
+              <p class="text-sm text-ink-muted mt-3 leading-relaxed">
+                Espacio reservado para incorporar nuevas acreditaciones académicas, tecnológicas y profesionales.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-champagne/25 text-xs text-ink-muted">
+              <span>En actualización constante</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 7: PROYECTOS                                                  -->
+    <!-- ===================================================================== -->
+    <section id="proyectos" class="py-20 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl reveal">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink-dark mt-2">
+            Proyectos y Experiencias Académicas
+          </h2>
+          <div class="w-12 h-0.5 bg-champagne mt-4"></div>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+          
+          <!-- Proyecto 1: SWAP ME UP -->
+          <article class="reveal rounded-3xl bg-warm-white border-editorial shadow-editorial hover:shadow-editorial-hover transition-all duration-300 overflow-hidden flex flex-col">
+            <!-- Ilustración editorial SVG minimalista -->
+            <div class="h-48 bg-gradient-to-br from-rose-pastel via-soft-beige to-warm-white border-b border-champagne/25 relative flex items-center justify-center p-6">
+              <svg class="w-full h-full max-w-[260px]" viewBox="0 0 260 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="20" y="18" width="220" height="94" rx="16" fill="#FAF8F6" stroke="#C9B18C" stroke-opacity="0.5"/>
+                <circle cx="75" cy="65" r="24" fill="#F7ECEE" stroke="#D8A7B1" stroke-width="1.5"/>
+                <circle cx="185" cy="65" r="24" fill="#F2ECE7" stroke="#C9B18C" stroke-width="1.5"/>
+                <path d="M108 56H152M152 56L144 49M152 56L144 63" stroke="#B87D8A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M152 74H108M108 74L116 67M108 74L116 81" stroke="#C9B18C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-warm-white/95 border-editorial text-xs font-semibold text-rose-dust-dark">
+                Expo Tech · 2026
+              </span>
+            </div>
+
+            <div class="p-7 sm:p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-2xl font-semibold text-ink-dark">SWAP ME UP</h3>
+                <p class="text-sm text-ink-muted mt-3 leading-relaxed">
+                  Proyecto académico de desarrollo web (2026). Plataforma orientada al intercambio, compra, venta y subasta de artículos coleccionables con enfoque en consumo responsable y conciencia ambiental.
+                </p>
+                <div class="mt-4 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial">
+                  <p class="text-xs font-semibold text-ink-dark uppercase tracking-wider">Participación personal</p>
+                  <p class="text-sm text-ink-muted mt-1">Desarrollo web y organización/colaboración en la base de datos junto con su compañera de equipo.</p>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-champagne/25 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full bg-rose-pastel/70 text-ink-dark text-xs font-medium">HTML</span>
+                <span class="px-3 py-1 rounded-full bg-rose-pastel/70 text-ink-dark text-xs font-medium">CSS</span>
+                <span class="px-3 py-1 rounded-full bg-rose-pastel/70 text-ink-dark text-xs font-medium">SQL</span>
+                <span class="px-3 py-1 rounded-full bg-rose-pastel/70 text-ink-dark text-xs font-medium">Supabase</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: EXPO DE LOGROS 2025 -->
+          <article class="reveal rounded-3xl bg-warm-white border-editorial shadow-editorial hover:shadow-editorial-hover transition-all duration-300 overflow-hidden flex flex-col">
+            <div class="h-48 bg-gradient-to-br from-soft-beige via-warm-white to-rose-pastel/70 border-b border-champagne/25 relative flex items-center justify-center p-6">
+              <svg class="w-full h-full max-w-[260px]" viewBox="0 0 260 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="35" y="22" width="190" height="86" rx="16" fill="#FAF8F6" stroke="#C9B18C" stroke-opacity="0.5"/>
+                <path d="M85 88V58M130 88V42M175 88V50" stroke="#D8A7B1" stroke-width="10" stroke-linecap="round"/>
+                <circle cx="130" cy="30" r="4" fill="#C9B18C"/>
+              </svg>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-warm-white/95 border-editorial text-xs font-semibold text-ink-dark">
+                2025
+              </span>
+            </div>
+
+            <div class="p-7 sm:p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-2xl font-semibold text-ink-dark">EXPO DE LOGROS 2025</h3>
+                <p class="text-sm text-ink-muted mt-3 leading-relaxed">
+                  Muestra académica y tecnológica enfocada en la presentación de soluciones creativas e impacto estudiantil ante audiencia académica y empresarial.
+                </p>
+                <div class="mt-4 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial">
+                  <p class="text-xs font-semibold text-ink-dark uppercase tracking-wider">Participación personal</p>
+                  <p class="text-sm text-ink-muted mt-1">Participación activa como desarrolladora y representación del proyecto ante audiencia académica y empresarial.</p>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-champagne/25 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-dark text-xs font-medium">Desarrollo</span>
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-dark text-xs font-medium">Presentación Ejecutiva</span>
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-dark text-xs font-medium">Trabajo en Equipo</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: HACKATHON 2024 -->
+          <article class="reveal rounded-3xl bg-warm-white border-editorial shadow-editorial hover:shadow-editorial-hover transition-all duration-300 overflow-hidden flex flex-col">
+            <div class="h-48 bg-gradient-to-br from-rose-pastel/60 via-warm-white to-soft-beige border-b border-champagne/25 relative flex items-center justify-center p-6">
+              <svg class="w-full h-full max-w-[260px]" viewBox="0 0 260 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="130" cy="65" r="42" fill="#FAF8F6" stroke="#C9B18C" stroke-opacity="0.6"/>
+                <circle cx="130" cy="65" r="24" fill="#F7ECEE" stroke="#D8A7B1" stroke-width="1.5"/>
+                <path d="M130 23V35M130 95V107M88 65H100M160 65H172" stroke="#B87D8A" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-warm-white/95 border-editorial text-xs font-semibold text-ink-dark">
+                2024
+              </span>
+            </div>
+
+            <div class="p-7 sm:p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-2xl font-semibold text-ink-dark">HACKATHON 2024</h3>
+                <p class="text-sm text-ink-muted mt-3 leading-relaxed">
+                  Participación académica colaborando con un equipo en el desarrollo de soluciones dentro de un entorno de innovación y retos tecnológicos.
+                </p>
+                <div class="mt-4 p-3.5 rounded-2xl bg-soft-beige/60 border-editorial">
+                  <p class="text-xs font-semibold text-ink-dark uppercase tracking-wider">Participación personal</p>
+                  <p class="text-sm text-ink-muted mt-1">Ideación, colaboración en equipo y resolución ágil de retos tecnológicos.</p>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-champagne/25 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-dark text-xs font-medium">Innovación</span>
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-dark text-xs font-medium">Retos Tecnológicos</span>
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-dark text-xs font-medium">Colaboración</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 4: DBA 2026 (Preparado para completar descripción futura) -->
+          <article class="reveal rounded-3xl bg-warm-white/75 border border-dashed border-champagne/75 overflow-hidden flex flex-col">
+            <div class="h-48 bg-soft-beige/50 border-b border-champagne/25 relative flex items-center justify-center p-6">
+              <svg class="w-full h-full max-w-[260px]" viewBox="0 0 260 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <ellipse cx="130" cy="44" rx="44" ry="12" fill="#FAF8F6" stroke="#C9B18C" stroke-width="1.5"/>
+                <path d="M86 44V65C86 71.6274 105.699 77 130 77C154.301 77 174 71.6274 174 65V44" stroke="#C9B18C" stroke-width="1.5"/>
+                <path d="M86 65V86C86 92.6274 105.699 98 130 98C154.301 98 174 92.6274 174 86V65" stroke="#D8A7B1" stroke-width="1.5"/>
+              </svg>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-warm-white border-editorial text-xs font-semibold text-champagne">
+                2026
+              </span>
+            </div>
+
+            <div class="p-7 sm:p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-2xl font-semibold text-ink-dark">DÍA DE LAS BUENAS ACCIONES</h3>
+                <p class="text-sm text-ink-muted mt-3 leading-relaxed">
+                  Jornada solidaria para regalar un día bonito a niños y adultos mayores, con entrega de regalos y ropa, y un bingo para compartir y sacar sonrisas.
+                </p>
+                <div class="mt-4 p-3.5 rounded-2xl bg-warm-white border-editorial">
+                  <p class="text-xs font-semibold text-ink-muted uppercase tracking-wider">Participación personal</p>
+                  <p class="text-sm text-ink-muted mt-1">Apoyo en el área de fotografía y marketing, capturando y difundiendo los momentos de la jornada.</p>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-champagne/25 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-muted text-xs font-medium">Fotografía</span>
+                <span class="px-3 py-1 rounded-full bg-soft-beige text-ink-muted text-xs font-medium">Marketing</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 8: VOLUNTARIADO Y LIDERAZGO                                   -->
+    <!-- ===================================================================== -->
+    <section id="voluntariado" class="py-20 sm:py-24 bg-soft-beige/55 border-y border-champagne/25">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center reveal">
+          <div class="lg:col-span-5 space-y-4">
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink-dark leading-tight">
+              Voluntariado y Liderazgo
+            </h2>
+            <div class="w-12 h-0.5 bg-champagne"></div>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed pt-2">
+              Mi trayectoria de voluntariado ha fortalecido mis habilidades de comunicación, servicio, trabajo en equipo, compromiso y liderazgo en la coordinación de actividades juveniles.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl bg-warm-white p-8 sm:p-9 border-editorial shadow-editorial">
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-5 border-b border-champagne/25">
+                <div>
+                  <h3 class="font-serif text-2xl font-semibold text-ink-dark">
+                    Voluntaria – Encuentro Juvenil en el Espíritu (EJE)
+                  </h3>
+                  <p class="text-sm font-medium text-rose-dust-dark mt-0.5">
+                    Parroquia Natividad de María
+                  </p>
+                </div>
+                <span class="px-3.5 py-1.5 rounded-full bg-rose-pastel text-ink-dark text-xs font-semibold">
+                  2023 – Actualidad
+                </span>
+              </div>
+
+              <ul class="mt-5 space-y-2.5 text-sm text-ink-muted">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rose-dust-dark font-bold mt-0.5">•</span>
+                  <span>Colaboración en la organización y logística de encuentros y actividades juveniles.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rose-dust-dark font-bold mt-0.5">•</span>
+                  <span>Responsabilidades de coordinación y apoyo en la secretaría, animación y acompañamiento de actividades.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rose-dust-dark font-bold mt-0.5">•</span>
+                  <span>Fortalecimiento continuo de habilidades de comunicación, servicio, trabajo en equipo, compromiso y liderazgo.</span>
+                </li>
+              </ul>
+
+              <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-3">
+                <div class="p-3 rounded-2xl bg-soft-beige/65 border-editorial text-center">
+                  <p class="text-xs sm:text-sm font-semibold text-ink-dark">Organización y Logística</p>
+                </div>
+                <div class="p-3 rounded-2xl bg-soft-beige/65 border-editorial text-center">
+                  <p class="text-xs sm:text-sm font-semibold text-ink-dark">Secretaría y Coordinación</p>
+                </div>
+                <div class="p-3 rounded-2xl bg-soft-beige/65 border-editorial text-center col-span-2 sm:col-span-1">
+                  <p class="text-xs sm:text-sm font-semibold text-ink-dark">Animación y Liderazgo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 9: IDIOMAS                                                    -->
+    <!-- ===================================================================== -->
+    <section id="idiomas" class="py-20 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl reveal">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink-dark mt-2">
+            Idiomas
+          </h2>
+          <div class="w-12 h-0.5 bg-champagne mt-4"></div>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Español -->
+          <div class="reveal rounded-3xl bg-warm-white p-7 border-editorial shadow-editorial">
+            <span class="text-xs font-semibold uppercase tracking-wider text-rose-dust-dark">ES</span>
+            <h3 class="font-serif text-2xl font-semibold text-ink-dark mt-2">Español</h3>
+            <p class="text-sm text-ink-muted mt-2">Nativo</p>
+            <div class="mt-4 w-full h-1.5 rounded-full bg-soft-beige overflow-hidden">
+              <div class="w-full h-full bg-rose-dust rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Inglés -->
+          <div class="reveal rounded-3xl bg-warm-white p-7 border-editorial shadow-editorial">
+            <span class="text-xs font-semibold uppercase tracking-wider text-rose-dust-dark">EN</span>
+            <h3 class="font-serif text-2xl font-semibold text-ink-dark mt-2">Inglés</h3>
+            <p class="text-sm text-ink-muted mt-2">Formación bilingüe (TOEIC: 580 pts)</p>
+            <div class="mt-4 w-full h-1.5 rounded-full bg-soft-beige overflow-hidden">
+              <div class="w-4/5 h-full bg-champagne rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Japonés -->
+          <div class="reveal rounded-3xl bg-warm-white p-7 border-editorial shadow-editorial">
+            <span class="text-xs font-semibold uppercase tracking-wider text-rose-dust-dark">JA</span>
+            <h3 class="font-serif text-2xl font-semibold text-ink-dark mt-2">Japonés</h3>
+            <p class="text-sm text-ink-muted mt-2">En aprendizaje</p>
+            <div class="mt-4 w-full h-1.5 rounded-full bg-soft-beige overflow-hidden">
+              <div class="w-1/3 h-full bg-rose-dust/70 rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Italiano -->
+          <div class="reveal rounded-3xl bg-warm-white p-7 border-editorial shadow-editorial">
+            <span class="text-xs font-semibold uppercase tracking-wider text-rose-dust-dark">IT</span>
+            <h3 class="font-serif text-2xl font-semibold text-ink-dark mt-2">Italiano</h3>
+            <p class="text-sm text-ink-muted mt-2">En aprendizaje</p>
+            <div class="mt-4 w-full h-1.5 rounded-full bg-soft-beige overflow-hidden">
+              <div class="w-1/3 h-full bg-rose-dust/70 rounded-full"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 10: CONTACTO                                                  -->
+    <!-- ===================================================================== -->
+    <section id="contacto" class="py-20 sm:py-28 bg-rose-pastel/45 border-t border-champagne/30">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-[2.25rem] bg-warm-white p-8 sm:p-12 lg:p-14 border-editorial-strong shadow-editorial text-center reveal">
+          <!-- Botón Principal de Correo + Copiar + Descargar CV PDF -->
+          <div class="mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3.5">
+            <a href="mailto:nathalieguerrero120@gmail.com?subject=Contacto%20Profesional%20-%20Portafolio" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-ink-dark hover:bg-rose-dust-dark text-warm-white text-sm font-medium transition-all duration-300 shadow-editorial">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              Enviar correo electrónico
+            </a>
+
+            <button type="button" onclick="copyEmail()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-soft-beige hover:bg-rose-pastel text-ink-dark text-sm font-medium border-editorial transition-colors cursor-pointer">
+              <svg class="w-4 h-4 text-rose-dust-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span id="copy-btn-text">nathalieguerrero120@gmail.com</span>
+            </button>
+
+            <a href="docs/resume_nathalie_guerrero.pdf" download class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-rose-pastel hover:bg-rose-dust/30 text-ink-dark text-sm font-medium border-editorial transition-colors cursor-pointer">
+              <svg class="w-4 h-4 text-rose-dust-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              Descargar CV (PDF)
+            </a>
+          </div>
+
+          <!-- Enlaces Directos Verificados -->
+          <div class="mt-10 pt-8 border-t border-champagne/30 grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+            <!-- Correo -->
+            <a href="mailto:nathalieguerrero120@gmail.com" class="group p-4 rounded-2xl bg-soft-beige/60 hover:bg-rose-pastel/60 border-editorial flex items-center gap-3.5 transition-all">
+              <div class="w-10 h-10 rounded-xl bg-warm-white border-editorial flex items-center justify-center text-rose-dust-dark shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs text-ink-muted">Correo Electrónico</p>
+                <p class="text-xs sm:text-sm font-semibold text-ink-dark truncate group-hover:text-rose-dust-dark transition-colors">nathalieguerrero120@gmail.com</p>
+              </div>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/nathalie-guerrero-o/" target="_blank" rel="noopener noreferrer" class="group p-4 rounded-2xl bg-soft-beige/60 hover:bg-rose-pastel/60 border-editorial flex items-center gap-3.5 transition-all">
+              <div class="w-10 h-10 rounded-xl bg-warm-white border-editorial flex items-center justify-center text-rose-dust-dark shrink-0">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs text-ink-muted">LinkedIn</p>
+                <p class="text-xs sm:text-sm font-semibold text-ink-dark truncate group-hover:text-rose-dust-dark transition-colors">/in/nathalie-guerrero-o</p>
+              </div>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/nathalieguerrero120-dot" target="_blank" rel="noopener noreferrer" class="group p-4 rounded-2xl bg-soft-beige/60 hover:bg-rose-pastel/60 border-editorial flex items-center gap-3.5 transition-all">
+              <div class="w-10 h-10 rounded-xl bg-warm-white border-editorial flex items-center justify-center text-rose-dust-dark shrink-0">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs text-ink-muted">GitHub</p>
+                <p class="text-xs sm:text-sm font-semibold text-ink-dark truncate group-hover:text-rose-dust-dark transition-colors">nathalieguerrero120-dot</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-warm-white border-t border-champagne/25 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-muted">
+      <div class="flex items-center gap-2.5">
+        <span class="font-serif text-base font-semibold text-ink-dark">Nathalie Andrea Guerrero Orta</span>
+        <span>·</span>
+        <span>Panamá</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <button type="button" onclick="openCvModal()" class="hover:text-ink-dark underline underline-offset-4 cursor-pointer">
+          Ver CV (1 página)
+        </button>
+        <a href="https://github.com/nathalieguerrero120-dot/nathalieguerrero120-dot.github.io" target="_blank" rel="noopener noreferrer" class="hover:text-ink-dark transition-colors">
+          Repositorio GitHub
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- NOTIFICACIÓN TOAST ELEGANTE (Sin alert())                             -->
+  <!-- ===================================================================== -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="px-5 py-3.5 rounded-2xl bg-ink-dark text-warm-white text-xs sm:text-sm font-medium shadow-xl flex items-center gap-2.5 border border-champagne/40">
+      <span class="w-2 h-2 rounded-full bg-rose-dust"></span>
+      <span id="toast-message">Correo copiado al portapapeles</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL DE CURRÍCULUM DE 1 PÁGINA + EXPORTACIÓN DIRECTA A PDF           -->
+  <!-- ===================================================================== -->
+  <div id="cv-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-ink-dark/60 backdrop-blur-xs p-3 sm:p-6">
+    <div class="max-w-4xl mx-auto my-4">
+      <!-- Barra superior del Modal + Guía rápida GitHub Pages (No se imprime) -->
+      <div class="no-print bg-warm-white rounded-t-3xl px-6 py-4 border-b border-champagne/30 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="font-serif text-xl font-semibold text-ink-dark">Currículum Vitae · 1 Página (Español)</h3>
+            <p class="text-xs text-ink-muted">Privacidad protegida: sin cédula, dirección personal, teléfono ni fecha de nacimiento.</p>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <button type="button" onclick="window.print()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-rose-dust-dark hover:bg-ink-dark text-white text-xs font-semibold transition-colors cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+              </svg>
+              Guardar / Imprimir PDF
+            </button>
+            <button type="button" onclick="closeCvModal()" aria-label="Cerrar vista previa del CV" class="p-2 rounded-full bg-soft-beige hover:bg-rose-pastel text-ink-dark transition-colors cursor-pointer">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- Guía discreta para guardar en GitHub Pages -->
+        <div class="p-3 rounded-2xl bg-soft-beige/80 border-editorial text-[11px] text-ink-muted flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <span>
+            Para guardar una copia, usa «Guardar / Imprimir PDF».
+          </span>
+        </div>
+      </div>
+
+      <!-- Documento de Currículum de Una Sola Página (Sin datos sensibles: sin cédula, dirección, teléfono 6961-2846 ni fecha de nacimiento) -->
+      <div id="cv-printable-area" class="bg-white rounded-b-3xl p-7 sm:p-10 shadow-2xl text-ink-dark">
+        <!-- Encabezado del CV -->
+        <div class="border-b-2 border-rose-dust pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-ink-dark tracking-tight leading-none">
+              Nathalie Andrea Guerrero Orta
+            </h1>
+            <p class="text-xs sm:text-sm font-semibold text-rose-dust-dark mt-1.5">
+              Bachiller en Tecnología | Interés en Recursos Humanos y Atención al Cliente
+            </p>
+          </div>
+          <div class="text-[11px] text-ink-muted sm:text-right space-y-0.5">
+            <p class="font-semibold text-ink-dark">Panamá, Panamá</p>
+            <p>nathalieguerrero120@gmail.com</p>
+            <p>linkedin.com/in/nathalie-guerrero-o</p>
+            <p>github.com/nathalieguerrero120-dot</p>
+            <p class="text-rose-dust-dark font-medium">nathalieguerrero120-dot.github.io</p>
+          </div>
+        </div>
+
+        <!-- Perfil Profesional -->
+        <div class="mt-4">
+          <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-rose-dust-dark border-b border-champagne/40 pb-1">Perfil Profesional</h2>
+          <p class="text-xs text-ink-muted mt-1.5 leading-relaxed">
+            Bachiller en Tecnología egresada del Instituto Fermín Naudeau (Promoción 2026) y egresada del Programa ¡Supérate! de Fundación JUPÁ (2024 – 2026). Durante mi formación he fortalecido mis competencias en inglés, tecnología y comunicación. Cuento con experiencia práctica en el área de Recursos Humanos y manejo avanzado de herramientas digitales. Me caracterizo por ser responsable, comunicativa, organizada, amable y tener facilidad para aprender, tomar iniciativa y trabajar en equipo.
+          </p>
+        </div>
+
+        <!-- Dos Columnas Principales -->
+        <div class="mt-4 grid grid-cols-1 md:grid-cols-12 gap-5">
+          <!-- Columna Izquierda CV -->
+          <div class="md:col-span-7 space-y-4">
+            <!-- Experiencia Laboral -->
+            <div>
+              <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-rose-dust-dark border-b border-champagne/40 pb-1">Experiencia Profesional</h2>
+              
+              <!-- Tocumen -->
+              <div class="mt-2">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 class="text-xs sm:text-[13px] font-bold text-ink-dark">Asistente Administrativa | Pasante | Recursos Humanos – Archivos</h3>
+                  <span class="text-[10px] font-semibold text-ink-muted shrink-0">Oct – Dic 2026</span>
+                </div>
+                <p class="text-[11px] font-semibold text-rose-dust-dark">Aeropuerto Internacional de Tocumen · Panamá</p>
+                <ul class="mt-1 space-y-0.5 text-[11px] text-ink-muted list-disc pl-4 leading-snug">
+                  <li>Apoyo en la organización y gestión de expedientes del personal.</li>
+                  <li>Archivo y clasificación de documentos, incluyendo justificaciones, en los expedientes correspondientes.</li>
+                  <li>Colaboración en el mantenimiento y actualización del archivo físico del departamento de Recursos Humanos.</li>
+                  <li>Contribución al orden y resguardo de la documentación del personal.</li>
+                </ul>
+              </div>
+
+              <!-- Grupo Fasa -->
+              <div class="mt-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 class="text-xs sm:text-[13px] font-bold text-ink-dark">Pasante – Recursos Humanos</h3>
+                  <span class="text-[10px] font-semibold text-ink-muted shrink-0">2026 (1 semana)</span>
+                </div>
+                <p class="text-[11px] font-semibold text-rose-dust-dark">Grupo Fasa – BMW de Costa del Este · Panamá</p>
+                <ul class="mt-1 space-y-0.5 text-[11px] text-ink-muted list-disc pl-4 leading-snug">
+                  <li>Apoyo en la actualización de datos y gestión documental de colaboradores.</li>
+                  <li>Colaboración en la preparación y envío de contratos a MITRADEL, así como recepción y archivo de documentos.</li>
+                  <li>Verificación de que los expedientes de nuevos ingresos contaran con la documentación requerida.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Formación Académica -->
+            <div>
+              <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-rose-dust-dark border-b border-champagne/40 pb-1">Formación Académica</h2>
+              <div class="mt-2 space-y-1.5 text-[11px]">
+                <div>
+                  <div class="flex items-baseline justify-between">
+                    <h3 class="font-bold text-ink-dark">Instituto Fermín Naudeau · Bachiller en Tecnología</h3>
+                    <span class="text-[10px] text-ink-muted">2023 – 2026</span>
+                  </div>
+                  <p class="text-ink-muted">Educación secundaria · Panamá (Promoción 2026)</p>
+                </div>
+                <div>
+                  <div class="flex items-baseline justify-between">
+                    <h3 class="font-bold text-ink-dark">Programa ¡Supérate! Fundación JUPÁ</h3>
+                    <span class="text-[10px] text-ink-muted">2024 – 2026</span>
+                  </div>
+                  <p class="text-ink-muted">Formación complementaria en inglés, tecnología, habilidades profesionales y desarrollo personal.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Proyectos Académicos -->
+            <div>
+              <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-rose-dust-dark border-b border-champagne/40 pb-1">Proyectos Académicos</h2>
+              <div class="mt-1.5 space-y-1.5 text-[11px] text-ink-muted leading-snug">
+                <div>
+                  <span class="font-bold text-ink-dark">Swap Me Up (2026 · Expo Tech):</span> Plataforma web de intercambio, compra, venta y subasta de artículos coleccionables con enfoque ambiental. Desarrollo web y organización de base de datos (HTML, CSS, SQL, Supabase).
+                </div>
+                <div>
+                  <span class="font-bold text-ink-dark">Expo de Logros (2025):</span> Participación como desarrolladora y representación del proyecto ante audiencia académica y empresarial.
+                </div>
+                <div>
+                  <span class="font-bold text-ink-dark">Hackathon (2024):</span> Colaboración en equipo desarrollando soluciones dentro de un entorno de innovación y retos tecnológicos.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha CV -->
+          <div class="md:col-span-5 space-y-3.5 bg-warm-white p-4 rounded-2xl border border-champagne/30">
+            <!-- Certificaciones -->
+            <div>
+              <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-rose-dust-dark border-b border-champagne/40 pb-1">Certificaciones y Cursos</h2>
+              <ul class="mt-1.5 space-y-1.5 text-[11px]">
+                <li>
+                  <p class="font-bold text-ink-dark">Microsoft Office Specialist (MOS): Excel Expert</p>
+                  <p class="text-ink-muted">Certificación MO-211 · Microsoft / Certiport (2026)</p>
+                </li>
+                <li>
+                  <p class="font-bold text-ink-dark">Certificación TOEIC</p>
+                  <p class="text-ink-muted">Resultado: 580 puntos (2026)</p>
+                </li>
+                <li>
+                  <p class="font-bold text-ink-dark">Capacitación sobre ahorro y finanzas personales</p>
+                  <p class="text-ink-muted">Banco Aliado (2026)</p>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Habilidades Técnicas -->
+            <div>
+              <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-rose-dust-dark border-b border-champagne/40 pb-1">Habilidades Técnicas</h2>
+              <ul class="mt-1.5 space-y-0.5 text-[11px] text-ink-muted leading-snug">
+                <li><strong class="text-ink-dark">Avanzado:</strong> Microsoft Excel (Excel Expert MOS), Canva</li>
+                <li><strong class="text-ink-dark">Intermedio:</strong> Microsoft Word, Outlook, Google Workspace</li>
+                <li><strong class="text-ink-dark">Básico:</strong> PowerPoint, HTML y CSS, Python, SQL y Supabase</li>
+              </ul>
+            </div>
+
+            <!-- Habilidades Interpersonales -->
+            <div>
+              <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-rose-dust-dark border-b border-champagne/40 pb-1">Habilidades Interpersonales</h2>
+              <p class="mt-1.5 text-[11px] text-ink-muted leading-snug">
+                Comunicación efectiva, trabajo en equipo, responsabilidad, organización, resolución de problemas, facilidad de aprendizaje, adaptabilidad e iniciativa.
+              </p>
+            </div>
+
+            <!-- Idiomas -->
+            <div>
+              <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-rose-dust-dark border-b border-champagne/40 pb-1">Idiomas</h2>
+              <p class="mt-1.5 text-[11px] text-ink-muted leading-snug">
+                Español (Nativo) · Inglés (Formación bilingüe – TOEIC 580 pts) · Japonés e Italiano (En aprendizaje)
+              </p>
+            </div>
+
+            <!-- Voluntariado -->
+            <div>
+              <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-rose-dust-dark border-b border-champagne/40 pb-1">Voluntariado y Liderazgo</h2>
+              <p class="mt-1.5 text-[11px] text-ink-muted leading-snug">
+                <strong class="text-ink-dark">Voluntaria – Encuentro Juvenil en el Espíritu (EJE)</strong> · Parroquia Natividad de María (2023 – Actualidad): Organización, logística, secretaría, animación y acompañamiento juvenil.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT MODULAR Y FUNCIONAL                                        -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. Control del menú móvil
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    function toggleMobileMenu() {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        iconOpen.classList.add('hidden');
+        iconClose.classList.remove('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      } else {
+        closeMobileMenu();
+      }
+    }
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // 2. Animaciones discretas al hacer scroll (IntersectionObserver)
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0 }
+    );
+
+    revealElements.forEach((el) => revealObserver.observe(el));
+
+    // 3. Resaltado activo en barra de navegación según sección visible
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach((section) => {
+        const sectionTop = section.offsetTop - 130;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach((link) => {
+        link.classList.remove('active', 'text-ink-dark');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active', 'text-ink-dark');
+        }
+      });
+    }, { passive: true });
+
+    // 4. Copiar correo electrónico con respaldo compatible con iframes
+    function copyEmail() {
+      const email = 'nathalieguerrero120@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Correo copiado: nathalieguerrero120@gmail.com');
+      } catch (err) {
+        showToast('Correo: nathalieguerrero120@gmail.com');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
+      setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
+      }, 3200);
+    }
+
+    // 5. Modal de Currículum y descarga PDF
+    const cvModal = document.getElementById('cv-modal');
+
+    function openCvModal() {
+      cvModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCvModal() {
+      cvModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    // Si el archivo docs/resume_nathalie_guerrero.pdf aún no existe en el servidor/preview,
+    // abre automáticamente la vista previa imprimible de 1 página para guardar el PDF al instante.
+    async function handlePdfDownload(event) {
+      try {
+        const response = await fetch('docs/resume_nathalie_guerrero.pdf', { method: 'HEAD' });
+        if (!response.ok) {
+          event.preventDefault();
+          openCvModal();
+          showToast('Usa "Guardar / Imprimir PDF" para descargar el archivo.');
+        }
+      } catch (e) {
+        event.preventDefault();
+        openCvModal();
+        showToast('Vista previa lista para exportar a PDF.');
+      }
+    }
+
+    // Cerrar modal con tecla Escape o clic fuera del documento
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !cvModal.classList.contains('hidden')) {
+        closeCvModal();
+      }
+    });
+
+    cvModal.addEventListener('click', (e) => {
+      if (e.target === cvModal) {
+        closeCvModal();
+      }
+    });
+  </script>
+</body>
+</html>
